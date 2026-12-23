@@ -1,0 +1,695 @@
+ *{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+ }
+
+ body{
+    background-color: #f7f1e6;
+
+    background-image:
+    /* うっすらチェック柄 */
+    repeating-conic-gradient(
+        rgba(190, 180, 155, 0.03) 0% 25%,
+        transparent 0% 50%
+    ),
+
+    /* 左上の柔らかい光 */
+    radial-gradient(
+        circle at 15% 20%,
+        rgba(210, 194, 153, 0.12) 0,
+        transparent 35%
+    ),
+
+    /* 右側の淡い緑 */
+    radial-gradient(
+        circle at 85% 75%,
+        rgba(190, 210, 165, 0.12) 0,
+        transparent 35%
+    ),
+
+    /* ベースのベージュ */
+    linear-gradient(
+        135deg,
+        #faf6ed,
+        #f1e8d8
+    );
+
+    background-size:
+        40px 40px,
+        auto,
+        auto,
+        auto;
+
+    background-attachment: fixed;
+
+    position: relative;
+    isolation: isolate;
+}
+
+ .header {
+    background:#fff;
+    padding:30px 0;
+
+ }
+
+ h1{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    color:#209A66;
+    margin-bottom: 20px;
+ }
+
+ ul{
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+ }
+
+ li{
+    list-style-type: none;
+    font-size: 20px;
+ }
+
+ a{
+   text-decoration: none;
+   color: #000;
+ }
+
+ .hero{
+   max-width: 800px;
+   background: #429454;
+   padding: 50px;
+   margin: 0 auto;
+ }
+
+ h2{
+   font-size: 40px;
+   font-weight: bold;
+   color: #fff;
+   margin-bottom: 25px;
+ }
+
+ .hero-description{
+   font-size: 22px;
+   color:#efefef;
+   line-height:1.6;
+   margin-bottom: 25px;
+ }
+
+.hero-anchor {
+   display: inline-block;
+   background:#173726;
+   color:#fff;
+   padding: 20px;
+}
+
+.point{
+   max-width: 800px;
+   margin: 70px auto;
+}
+
+h3{
+   font-size: 20px;
+   font-weight: bold;
+   margin-bottom: 30px;
+}
+
+.cards{
+   display: flex;
+   column-gap: 40px;
+}
+
+.card-item{
+   background: #fff;
+   padding: 30px 20px;
+}
+
+h4{
+   font-size:18px;
+   font-weight: bold;
+   margin-bottom: 20px;
+}
+
+.point-description{
+   font-size: 16px;
+   line-height: 1.8;
+     /* 付せんのデザイン */
+    background-color: #C5E8A4;
+    padding: 15px;
+    margin-top: 20px;
+    box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.15);
+    position: relative;
+    transform: rotate(-1deg);
+}
+
+.point-description::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 40%;
+    width: 60px;
+    height: 20px;
+    background-color: rgba(135, 206, 250, 0.8);
+    transform: rotate(-3deg);
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 35px 5%;
+    background: #f3f8f0;
+}
+
+/* 緑色のボタン */
+.footer-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 1150px;
+    min-height: 72px;
+    padding: 20px;
+    background: #28694d;
+    color: #ffffff;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* マウスを合わせたとき */
+.footer-button:hover {
+    background: #1d503a;
+}
+
+/* 下の説明文 */
+.footer-description {
+    font-size: 14px;
+    color: #777777;
+    text-align: center;
+    margin: 0;
+}
+
+.card-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 農家さん紹介 */
+.farmer {
+    padding: 50px 25px;
+    background-color: #f3f1e9;
+}
+
+.farmer h3 {
+    font-size: 25px;
+    margin-bottom: 30px;
+    color:#000000; 
+}
+
+.farmer-item {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.farmer-item h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.farmer-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.farmer-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.farmer-item p {
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.yasai-illust {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.sns-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  background: white;
+}
+
+.sns-links a {
+  color: #222;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.sns-links a:hover {
+  color: #209A66;
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 768px) {
+
+    /* ヘッダー */
+    .header {
+        padding: 25px 15px;
+    }
+
+    .header h1 {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .header ul {
+        flex-wrap: wrap;
+        gap: 12px 16px;
+    }
+
+    .header li {
+        font-size: 16px;
+    }
+
+    /* 紹介エリア */
+    .hero {
+        width: calc(100% - 32px);
+        padding: 35px 25px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    /* 野菜紹介 */
+    .point {
+        width: calc(100% - 32px);
+        margin: 50px auto;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .card-item {
+        min-width: 0;
+    }
+
+    /* 農家さん紹介 */
+    .farmer {
+        padding: 40px 18px;
+    }
+
+    .farmer-item {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+        /* 野菜紹介のエリア */
+    .point {
+        width: calc(100% - 30px);
+        margin: 40px auto;
+    }
+
+    /* 野菜カードを1列にする */
+    .cards {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    /* カードの大きさ */
+    .card-item {
+        width: 100%;
+        min-width: 0;
+        padding: 25px 20px;
+    }
+
+    /* 野菜の名前 */
+    .card-item h4 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+
+    /* 野菜の写真 */
+    .card-item img {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        height: 220px;
+        object-fit: cover;
+        margin: 0 auto;
+    }
+
+    /* 緑色の付せん */
+    .point-description {
+        font-size: 16px;
+        line-height: 1.8;
+        padding: 15px;
+    }
+
+    .farmer {
+        padding: 30px 12px;
+    }
+
+    .farmer h3 {
+        font-size: 21px;
+        margin-bottom: 22px;
+    }
+
+    .farmer-item {
+        padding: 18px;
+        margin-bottom: 20px;
+    }
+
+    .farmer-item h2 {
+        font-size: 19px;
+        margin-bottom: 16px;
+    }
+
+    .farmer-item img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 18px;
+    }
+
+    .farmer-item p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+}
+
+/* ヘッダー */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4%;
+    background: #fff;
+}
+
+.site-logo {
+    color: #28694d;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.site-logo small {
+    display: block;
+    font-size: 12px;
+}
+
+.site-nav {
+    display: flex;
+    gap: 35px;
+}
+
+.site-nav a {
+    color: #222;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* メイン画像の3分割 */
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    height: 750px;
+    gap: 8px;
+}
+
+/* 画像カード */
+.hero-card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    color: white;
+}
+
+.hero-main {
+    grid-row: span 2;
+}
+
+.hero-card img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    inset: 0;
+    transition: 0.4s;
+}
+
+/* 画像にマウスを合わせたとき */
+.hero-card:hover img {
+    transform: scale(1.04);
+}
+
+/* 文字を読みやすくする */
+.hero-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent,
+        rgba(0,0,0,0.55)
+    );
+}
+
+.hero-text {
+    position: absolute;
+    z-index: 1;
+    bottom: 40px;
+    left: 35px;
+    color: white;
+}
+
+.hero-text p {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.hero-text h2 {
+    font-size: 35px;
+    margin: 10px 0;
+    color: white;
+}
+
+/* ポスターをクリックできるようにする */
+#poster-link {
+    display: block;
+    cursor: pointer;
+}
+
+/* 拡大表示の背景 */
+.poster-modal {
+    display: none;
+}
+
+.poster-modal:target {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* 柏産の野菜のポスター：中央に中くらいのサイズで表示 */
+.point .cards {
+    display: flex;
+    justify-content: center;
+}
+
+.point .card-item {
+    width: 320px;
+    max-width: 100%;
+}
+
+.point .card-item img {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+#poster-link {
+    display: block;
+     width: 100%;
+    max-width: 260px;
+    margin: 0 auto;
+    cursor: zoom-in;
+}
+
+#poster-link img {
+    display: block;
+    width: 100% !important;
+    max-width: 260px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    margin: 0 auto;
+}
+
+/* 拡大したポスター */
+.poster-modal img {
+    position: relative;
+    z-index: 1;
+    width: auto;
+    max-width: min(40vw, 875px);
+    max-height: 80vh;
+    height: auto;
+    object-fit: contain;
+}
+
+/* スマートフォン対応 */
+@media screen and (max-width: 600px) {
+    .poster-modal img {
+        max-width: 85vw;
+        max-height: 75vh;
+    }
+}
+
+/* 背景部分 */
+.poster-modal-bg {
+    position: absolute;
+    inset: 0;
+}
+
+/* 閉じるボタン */
+.poster-modal-close {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    z-index: 2;
+    color: white;
+    font-size: 45px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 新しいポスターとCOMING SOON */
+.poster-comingsoon {
+    max-width: 900px;
+    width: calc(100% - 40px);
+    margin: 50px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* 左側 */
+.poster-side {
+    background: #ffffff;
+    border-radius: 14px;
+    min-height: 350px;
+    padding: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 新しいポスター */
+.poster-link-new {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+}
+
+.poster-link-new img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* 右側 */
+.coming-side {
+    background: #e8f0e6;
+    border-radius: 14px;
+    min-height: 350px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* COMING */
+.coming-en {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #28694d;
+}
+
+/* SOON */
+.coming-side h2 {
+    font-size: 48px;
+    color: #28694d;
+    margin: 10px 0 20px;
+}
+
+/* 説明文 */
+.coming-note {
+    font-size: 16px;
+    color: #555;
+}
+
+/* 前回のポスターの表示 */
+.poster-side {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+/* 前回のポスターという見出し */
+.poster-heading {
+    font-size: 20px;
+    font-weight: bold;
+    color: #28694d;
+    margin: 0;
+}
